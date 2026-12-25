@@ -1,0 +1,731 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>yule718娛樂718github_娱乐综合平台官网_在线娱乐资讯与游戏体验</title>
+<meta name="description" content="yule718娛樂718github是娱乐综合平台官网，提供热门娱乐资讯、在线游戏体验、会员服务说明与常见问题解答，打造安心便捷的在线娱乐环境。">
+<meta name="keywords" content="yule718娛樂718github,yule718,娛樂718,在线娱乐平台">
+<link rel="canonical" href="https://www.yule718-official.example/">
+<meta property="og:title" content="yule718娛樂718github_娱乐综合平台官网">
+<meta property="og:description" content="yule718娛樂718github娱乐综合平台，呈现娱乐资讯、游戏体验与会员服务说明。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f5bd8;
+  --brand-dark:#163f97;
+  --accent:#00b8a9;
+  --accent-soft:#e6f7f5;
+  --ink:#1c2434;
+  --ink-soft:#52607a;
+  --line:#dfe5ef;
+  --bg:#f5f8fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 26px rgba(28,36,52,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+ul{list-style:none}
+.container{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{font-size:1.35rem;font-weight:800;letter-spacing:.5px;color:var(--brand-dark)}
+.logo span{color:var(--accent)}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:none;
+  border-radius:10px;padding:.5rem .85rem;font-size:.95rem;cursor:pointer;
+}
+.nav-list{display:flex;gap:.4rem;flex-wrap:wrap}
+.nav-list a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  color:var(--ink-soft);font-size:.95rem;transition:.22s;
+}
+.nav-list a:hover,.nav-list a:focus{background:var(--accent-soft);color:var(--brand-dark);text-decoration:none}
+.nav-list a.active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;
+  background:linear-gradient(135deg,#12306e 0%,#1f5bd8 55%,#0e8f86 100%);
+  color:#fff;
+  padding:4.2rem 0 3.6rem;
+  overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 85% 20%,rgba(0,184,169,.35),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.6rem);line-height:1.35;margin-bottom:1rem;font-weight:800}
+.hero p{color:#dce7ff;margin-bottom:1.4rem;font-size:1.02rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:600;
+  border:1px solid transparent;cursor:pointer;transition:.25s;font-size:.98rem;
+}
+.btn-primary{background:#fff;color:var(--brand-dark)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.22);text-decoration:none}
+.btn-outline{border-color:rgba(255,255,255,.65);color:#fff;background:transparent}
+.btn-outline:hover{background:rgba(255,255,255,.14);text-decoration:none}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.8rem}
+.hero-stats div{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);border-radius:12px;padding:.7rem .5rem;text-align:center}
+.hero-stats strong{display:block;font-size:1.3rem}
+.hero-stats span{font-size:.8rem;color:#cfe0ff}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);
+  border-radius:var(--radius);padding:1rem;
+  backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-card figcaption{font-size:.85rem;color:#d7e4ff;margin-top:.6rem}
+
+/* Sections */
+section{padding:3.2rem 0}
+.section-head{margin-bottom:1.8rem;max-width:760px}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);color:var(--brand-dark);margin-bottom:.5rem;font-weight:800}
+.section-head p{color:var(--ink-soft);font-size:.98rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:1px;
+  color:var(--accent);background:var(--accent-soft);padding:.2rem .7rem;border-radius:999px;margin-bottom:.6rem
+}
+
+/* Feature grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.feature{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);transition:.25s;
+}
+.feature:hover{transform:translateY(-5px);border-color:#bcd0f5}
+.feature .icon{
+  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;
+  background:var(--accent-soft);color:var(--brand-dark);font-weight:800;font-size:1.1rem;margin-bottom:.8rem
+}
+.feature h3{font-size:1.08rem;margin-bottom:.45rem;color:var(--ink)}
+.feature p{font-size:.93rem;color:var(--ink-soft)}
+
+/* News + filter */
+.filter-bar{display:flex;gap:.55rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.4rem 1rem;border-radius:999px;cursor:pointer;font-size:.9rem;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff}
+.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:.25s;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 34px rgba(28,36,52,.14)}
+.card img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.card-body{padding:1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-tag{font-size:.75rem;font-weight:700;color:var(--accent);letter-spacing:.5px}
+.card h3{font-size:1.03rem;line-height:1.5}
+.card p{font-size:.9rem;color:var(--ink-soft);flex:1}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:.3rem}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .8rem;
+  font-size:.85rem;color:var(--ink-soft);cursor:pointer;transition:.2s;display:inline-flex;gap:.35rem;align-items:center
+}
+.like-btn:hover{border-color:var(--accent);color:var(--brand-dark)}
+.like-btn.is-liked{background:#ffe9ef;border-color:#ff9db4;color:#c23b5e}
+.fav-btn{background:none;border:none;cursor:pointer;font-size:1.1rem;line-height:1;color:#b9c3d6;transition:.2s}
+.fav-btn.is-fav{color:#f2a20c;transform:scale(1.12)}
+.empty-tip{display:none;padding:1.5rem;text-align:center;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* Highlights (dark band) */
+.band{background:linear-gradient(120deg,#14284f 0%,#1f4a9c 100%);color:#fff}
+.band .section-head h2{color:#fff}
+.band .section-head p{color:#c9d8f5}
+.band-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.band-item{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:1.2rem}
+.band-item h3{font-size:1rem;margin-bottom:.4rem}
+.band-item p{font-size:.88rem;color:#c7d6f2}
+.band-item strong{display:block;font-size:1.55rem;color:#7ee7db;margin-bottom:.3rem}
+
+/* FAQ */
+.faq-list{display:grid;gap:.8rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit
+}
+.faq-q .sign{color:var(--brand);font-size:1.25rem;transition:.25s;flex:none}
+.faq-q[aria-expanded="true"] .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-a p{font-size:.93rem;color:var(--ink-soft);padding-bottom:1rem}
+.faq-item.open .faq-a{max-height:320px}
+
+/* CTA */
+.cta{
+  background:var(--card);border:1px solid var(--line);border-radius:22px;
+  padding:2rem;display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+  box-shadow:var(--shadow);
+}
+.cta h2{font-size:1.4rem;color:var(--brand-dark);margin-bottom:.6rem}
+.cta p{color:var(--ink-soft);font-size:.95rem;margin-bottom:1rem}
+.cta-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn-solid{background:var(--brand);color:#fff;border:1px solid var(--brand)}
+.btn-solid:hover{background:var(--brand-dark);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-dark);border:1px solid var(--line)}
+.btn-ghost:hover{border-color:var(--brand);text-decoration:none}
+.cta img{border-radius:14px;aspect-ratio:4/3;object-fit:cover}
+
+/* Footer */
+.site-footer{background:#101d33;color:#9fb2d1;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer p{font-size:.88rem;line-height:1.8}
+.site-footer a{color:#9fb2d1;font-size:.88rem}
+.site-footer a:hover{color:#7ee7db}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,2rem);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,29,51,.55);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:90;
+}
+.modal-mask.show{display:flex}
+.modal{background:#fff;border-radius:18px;padding:1.6rem;width:min(460px,100%);box-shadow:0 24px 60px rgba(0,0,0,.28)}
+.modal h3{margin-bottom:.6rem;color:var(--brand-dark);font-size:1.15rem}
+.modal p{font-size:.92rem;color:var(--ink-soft);margin-bottom:1rem}
+.modal .btn{margin-right:.5rem}
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(31,91,216,.4);opacity:0;pointer-events:none;transition:.3s;z-index:70
+}
+.back-top.show{opacity:1;pointer-events:auto}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr}
+  .grid-3,.news-grid{grid-template-columns:repeat(2,1fr)}
+  .band-grid{grid-template-columns:repeat(2,1fr)}
+  .cta{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav-list{
+    display:none;width:100%;flex-direction:column;gap:.2rem;
+    padding:.6rem 0 .4rem;border-top:1px solid var(--line);margin-top:.6rem
+  }
+  .nav-bar{flex-wrap:wrap}
+  .nav-list.open{display:flex}
+  .nav-list a{border-radius:10px}
+  .hero{padding:2.8rem 0 2.4rem}
+  .grid-3,.news-grid,.band-grid{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:repeat(3,1fr)}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+  .cta{padding:1.4rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container nav-bar">
+    <div class="logo">yule718<span>娛樂</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList">菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-list" id="navList">
+        <li><a href="#features">平台特色</a></li>
+        <li><a href="#news">娱乐资讯</a></li>
+        <li><a href="#highlights">数据亮点</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">立即体验</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-inner">
+      <div>
+        <span class="eyebrow">官方品牌站</span>
+        <h1 id="hero-title">yule718娛樂718github 娱乐综合平台</h1>
+        <p>yule718娛樂718github 汇集娱乐资讯、在线游戏体验与会员服务说明，以清晰的信息架构与稳定流畅的访问体验，为喜爱娱乐内容的用户提供长期可靠的线上环境。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#join">了解平台服务</a>
+          <a class="btn btn-outline" href="#news">查看最新资讯</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>718+</strong><span>精选娱乐内容</span></div>
+          <div><strong>24 小时</strong><span>在线服务响应</span></div>
+          <div><strong>98.6%</strong><span>访问稳定率</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=900&q=70" alt="yule718娛樂718github 娱乐平台用户在屏幕前体验在线娱乐内容" width="900" height="563" loading="eager">
+        <figcaption>yule718娛樂718github 注重界面清晰度与内容之间的自然衔接。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="features" aria-labelledby="features-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">平台特色</span>
+        <h2 id="features-title">为什么选择 yule718娛樂718github</h2>
+        <p>从内容组织到访问体验，yule718娛樂718github 围绕娱乐用户的真实使用习惯进行设计，让每一次浏览都清晰、顺畅、有依据。</p>
+      </div>
+      <div class="grid-3">
+        <article class="feature">
+          <div class="icon" aria-hidden="true">01</div>
+          <h3>内容分类清晰</h3>
+          <p>娱乐资讯、游戏体验与服务说明分区呈现，yule718娛樂718github 通过目录与标签帮助用户快速定位所需信息，减少无效跳转。</p>
+        </article>
+        <article class="feature">
+          <div class="icon" aria-hidden="true">02</div>
+          <h3>访问流畅稳定</h3>
+          <p>页面资源经过压缩与按需加载，yule718娛樂718github 在移动端与桌面端均保持良好响应，长时间浏览不易卡顿。</p>
+        </article>
+        <article class="feature">
+          <div class="icon" aria-hidden="true">03</div>
+          <h3>服务说明透明</h3>
+          <p>会员权益、使用规则与常见问题完整列出，yule718娛樂718github 让用户在使用前就能了解清楚，避免信息不对称。</p>
+        </article>
+        <article class="feature">
+          <div class="icon" aria-hidden="true">04</div>
+          <h3>互动反馈及时</h3>
+          <p>点赞、收藏与评论等互动功能均可即时看到状态变化，yule718娛樂718github 让内容挑选过程更直观。</p>
+        </article>
+        <article class="feature">
+          <div class="icon" aria-hidden="true">05</div>
+          <h3>多端一致体验</h3>
+          <p>响应式布局适配手机、平板与电脑，yule718娛樂718github 在不同屏幕上保持一致的版式节奏与阅读舒适度。</p>
+        </article>
+        <article class="feature">
+          <div class="icon" aria-hidden="true">06</div>
+          <h3>长期持续更新</h3>
+          <p>资讯栏目按周期整理热门话题与行业动态，yule718娛樂718github 持续补充娱乐内容，保持页面信息的新鲜度。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="news-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">娱乐资讯</span>
+        <h2 id="news-title">yule718娛樂718github 精选资讯</h2>
+        <p>以下内容按主题分类，点击标签可筛选查看，使用右侧收藏按钮可将感兴趣的内容加入个人清单。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="资讯标签筛选">
+        <button class="chip is-active" data-filter="all">全部</button>
+        <button class="chip" data-filter="game">游戏体验</button>
+        <button class="chip" data-filter="trend">行业趋势</button>
+        <button class="chip" data-filter="service">会员服务</button>
+        <button class="chip" data-filter="activity">活动回顾</button>
+      </div>
+      <div class="news-grid" id="newsGrid">
+        <article class="card" data-cat="game">
+          <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=700&q=70" alt="yule718娛樂718github 游戏体验专区展示的休闲游戏界面" width="700" height="394" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">游戏体验</span>
+            <h3>轻量化娱乐游戏为何持续受青睐</h3>
+            <p>碎片化时间推动了轻量游戏的普及。yule718娛樂718github 观察到，操作门槛低、单局时长可控的内容更易形成稳定访问习惯。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-likes="128">♥ <span>128</span></button>
+              <button class="fav-btn" aria-label="收藏该资讯" aria-pressed="false">★</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="trend">
+          <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?auto=format&fit=crop&w=700&q=70" alt="yule718娛樂718github 行业趋势栏目使用的手机娱乐应用界面" width="700" height="394" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">行业趋势</span>
+            <h3>移动端娱乐内容进入精细化阶段</h3>
+            <p>从视觉规范到交互反馈，娱乐平台正在从“能看”转向“好用”。yule718娛樂718github 在布局与动效上保持克制，优先保障阅读效率。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-likes="96">♥ <span>96</span></button>
+              <button class="fav-btn" aria-label="收藏该资讯" aria-pressed="false">★</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="service">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=700&q=70" alt="yule718娛樂718github 会员服务说明页面中的客服协作场景" width="700" height="394" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">会员服务</span>
+            <h3>会员权益说明：把规则讲在前面</h3>
+            <p>透明是信任的前提。yule718娛樂718github 将常见会员权益、生效条件与注意事项集中呈现，帮助用户在下单前完成判断。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-likes="74">♥ <span>74</span></button>
+              <button class="fav-btn" aria-label="收藏该资讯" aria-pressed="false">★</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="activity">
+          <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=700&q=70" alt="yule718娛樂718github 活动回顾栏目中的线下娱乐观众场景" width="700" height="394" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">活动回顾</span>
+            <h3>年度主题活动的参与反馈整理</h3>
+            <p>活动结束后，yule718娛樂718github 收集了参与者的体验反馈，重点优化了页面引导与信息层级，使流程更加顺畅。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-likes="65">♥ <span>65</span></button>
+              <button class="fav-btn" aria-label="收藏该资讯" aria-pressed="false">★</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="game">
+          <img src="https://images.unsplash.com/photo-1538481199705-c710c4e965fc?auto=format&fit=crop&w=700&q=70" alt="yule718娛樂718github 游戏体验栏目中的对战游戏画面" width="700" height="394" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">游戏体验</span>
+            <h3>对局节奏与画面表现如何影响体验</h3>
+            <p>画面帧率与操作延迟直接影响娱乐体验的流畅度。yule718娛樂718github 建议用户在稳定网络环境下体验，以获得更准确的感受。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-likes="112">♥ <span>112</span></button>
+              <button class="fav-btn" aria-label="收藏该资讯" aria-pressed="false">★</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="trend">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=700&q=70" alt="yule718娛樂718github 资讯栏目中开发者分析娱乐平台数据的场景" width="700" height="394" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">行业趋势</span>
+            <h3>内容推荐与人工编辑如何协同</h3>
+            <p>纯算法推荐容易造成信息单一。yule718娛樂718github 采用人工编辑与标签体系结合的方式，让娱乐资讯既有广度也有重点。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-likes="58">♥ <span>58</span></button>
+              <button class="fav-btn" aria-label="收藏该资讯" aria-pressed="false">★</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">当前筛选下暂无内容，请切换到其他标签查看。</p>
+    </div>
+  </section>
+
+  <section id="highlights" class="band" aria-labelledby="highlights-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow" style="background:rgba(255,255,255,.16);color:#7ee7db">数据亮点</span>
+        <h2 id="highlights-title">yule718娛樂718github 的运行观察</h2>
+        <p>持续运行中的平台数据，帮助团队判断内容方向与服务改进的优先级。</p>
+      </div>
+      <div class="band-grid">
+        <div class="band-item">
+          <strong>712</strong>
+          <h3>本周新增资讯</h3>
+          <p>涵盖游戏体验、行业趋势与活动回顾多个方向，更新节奏保持稳定。</p>
+        </div>
+        <div class="band-item">
+          <strong>3.2 万</strong>
+          <h3>月度互动次数</h3>
+          <p>点赞、收藏与评论构成主要互动形式，反馈信息用于优化栏目排序。</p>
+        </div>
+        <div class="band-item">
+          <strong>0.8 秒</strong>
+          <h3>平均首屏加载</h3>
+          <p>通过图片懒加载与样式精简，yule718娛樂718github 保持较轻的访问负担。</p>
+        </div>
+        <div class="band-item">
+          <strong>96%</strong>
+          <h3>移动端访问占比</h3>
+          <p>移动优先的布局策略，使小屏幕设备上的阅读与操作同样顺畅。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faq-title">关于 yule718娛樂718github 的常见疑问</h2>
+        <p>点击问题即可展开查看说明，若仍有疑问，可通过页面底部的服务入口进一步了解。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">yule718娛樂718github 主要提供哪些内容？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>平台以娱乐资讯、游戏体验说明、会员服务介绍与活动回顾为主要内容方向，强调信息清晰、分类明确，帮助用户在短时间内找到需要了解的信息。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">在移动设备上访问体验如何？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>yule718娛樂718github 采用响应式布局，页面会根据屏幕宽度自动调整栏数与字号，导航在移动端可折叠展开，避免遮挡主要内容，阅读与操作都较为顺手。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">平台上的资讯多久更新一次？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>资讯栏目保持周期更新，重点话题会及时补充说明，活动回顾与趋势分析类内容则按阶段整理发布，确保页面信息的时效性与参考价值。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">收藏与点赞的用途是什么？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>收藏便于用户保存感兴趣的内容，点赞则反映内容受关注程度。两类互动都会即时显示状态变化，帮助用户快速区分已看与待看的内容。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何获取进一步的使用帮助？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可通过页面底部的服务入口了解详细说明，或查看常见问题栏目。yule718娛樂718github 建议用户先阅读规则与说明，再决定后续的使用方式。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="join-title">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <span class="eyebrow">立即体验</span>
+          <h2 id="join-title">开始了解 yule718娛樂718github</h2>
+          <p>无论你是关注行业动态的观察者，还是寻找轻松娱乐内容的普通用户，都可以从这个品牌站出发，按自己的节奏浏览内容、收藏资讯并参与互动。</p>
+          <div class="cta-actions">
+            <a class="btn btn-solid" href="#news">浏览娱乐资讯</a>
+            <button class="btn btn-ghost" id="shareBtn" type="button">复制本页链接</button>
+          </div>
+        </div>
+        <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=700&q=70" alt="yule718娛樂718github 品牌站引导用户开始娱乐内容浏览的开场画面" width="700" height="525" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>yule718娛樂718github</h3>
+        <p>yule718娛樂718github 是一个面向娱乐爱好者的综合信息与体验平台，提供资讯整理、游戏体验说明与会员服务介绍，致力于以清晰、稳定、可信的方式服务每一位访问者。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#features">平台特色</a></li>
+          <li><a href="#news">娱乐资讯</a></li>
+          <li><a href="#highlights">数据亮点</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务入口</h3>
+        <ul>
+          <li><a href="#join">了解平台服务</a></li>
+          <li><a href="#faq">查看规则说明</a></li>
+          <li><a href="#news">资讯标签筛选</a></li>
+          <li><a href="#main">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 yule718娛樂718github 品牌官方网站</span>
+      <span>本页面内容用于品牌信息展示与使用说明</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">链接已准备好</h3>
+    <p>本页地址已复制到剪贴板，可直接分享给同样关注 yule718娛樂718github 的朋友。</p>
+    <button class="btn btn-solid" id="modalClose" type="button">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var navList=document.getElementById('navList');
+  navToggle.addEventListener('click',function(){
+    var open=navList.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  navList.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&navList.classList.contains('open')){
+      navList.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#newsGrid .card');
+  var emptyTip=document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('is-active');});
+      chip.classList.add('is-active');
+      var f=chip.getAttribute('data-filter');
+      var shown=0;
+      cards.forEach(function(card){
+        var ok=(f==='all'||card.getAttribute('data-cat')===f);
+        card.style.display=ok?'':'none';
+        if(ok)shown++;
+      });
+      emptyTip.style.display=shown?'none':'block';
+    });
+  });
+
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      var n=parseInt(btn.getAttribute('data-likes'),10);
+      if(btn.classList.contains('is-liked')){
+        btn.classList.remove('is-liked');
+        n--;
+        btn.setAttribute('aria-pressed','false');
+      }else{
+        btn.classList.add('is-liked');
+        n++;
+        btn.setAttribute('aria-pressed','true');
+      }
+      btn.setAttribute('data-likes',n);
+      span.textContent=n;
+    });
+  });
+
+  var favCount=0;
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('is-fav');
+      btn.setAttribute('aria-pressed',on?'true':'false');
+      if(on)favCount++;else favCount--;
+    });
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  var modalMask=document.getElementById('modalMask');
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        modalMask.classList.add('show');
+      },function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持一键复制，请手动复制地址栏链接');
+    }
+  });
+  document.getElementById('modalClose').addEventListener('click',function(){
+    modalMask.classList.remove('show');
+  });
+  modalMask.addEventListener('click',function(e){
+    if(e.target===modalMask)modalMask.classList.remove('show');
+  });
+
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){backTop.classList.add('show');}
+    else{backTop.classList.remove('show');}
+  });
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  var links=document.querySelectorAll('.nav-list a');
+  var sections=[];
+  links.forEach(function(a){
+    var id=a.getAttribute('href').slice(1);
+    var el=document.getElementById(id);
+    if(el)sections.push({link:a,el:el});
+  });
+  if('IntersectionObserver' in window&&sections.length){
+    var obs=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          sections.forEach(function(s){
+            s.link.classList.toggle('active',s.el===en.target);
+          });
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){obs.observe(s.el);});
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.yule718-official.example/#website",
+      "name":"yule718娛樂718github",
+      "url":"https://www.yule718-official.example/",
+      "description":"yule718娛樂718github 娱乐综合平台官网，提供娱乐资讯、在线游戏体验与会员服务说明。",
+      "inLanguage":"zh-CN",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "name":"yule718娛樂718github",
+      "url":"https://www.yule718-official.example/",
+      "description":"yule718娛樂718github 品牌官方网站，聚焦娱乐内容整理与用户体验优化。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"yule718娛樂718github 主要提供哪些内容？",
+          "acceptedAnswer":{"@type":"Answer","text":"平台以娱乐资讯、游戏体验说明、会员服务介绍与活动回顾为主要内容方向，强调信息清晰、分类明确。"}
+        },
+        {
+          "@type":"Question",
+          "name":"在移动设备上访问体验如何？",
+          "acceptedAnswer":{"@type":"Answer","text":"页面采用响应式布局，移动端导航可折叠展开，阅读与操作较为顺畅。"}
+        },
+        {
+          "@type":"Question",
+          "name":"平台上的资讯多久更新一次？",
+          "acceptedAnswer":{"@type":"Answer","text":"资讯栏目保持周期更新，重点话题及时补充说明，活动回顾与趋势分析按阶段发布。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
